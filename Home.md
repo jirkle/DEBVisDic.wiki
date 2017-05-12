@@ -1,1 +1,10 @@
 Welcome to the DEBVisDic wiki!
+
+DEBVisDic is a tool for showing and editing WordNets. It was developed to communicate with DEB server. This project aims to extend it with ILI WordNets (https://github.com/globalwordnet/ili) using XML or RDF interface, clean up the code, add new functionalities and fix bugs:
+
+* Size of result select box - DONE
+* User interface enhancement
+* Add select box to relations in edit tab
+* Auto look up function bug - DONE
+* Update of preview when word was edited - DONE
+* Interconnection with ILI
