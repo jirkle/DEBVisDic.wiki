@@ -4,7 +4,7 @@ DEBVisDic is a tool for showing and editing WordNets. It was developed to commun
 
 * Size of result select box - DONE
 * User interface enhancement - IN PROGRESS, jirkle
-* Add select box to relations in edit tab
+* Add select box to relations in edit tab - IN PROGRESS, Bubbbbba
 * Auto look up function bug - DONE
 * Update of preview when word was edited - DONE
 * Interconnection with ILI
